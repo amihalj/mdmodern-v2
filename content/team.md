@@ -67,7 +67,7 @@ list:
     img: /img/people/Josh_Dolisca.jpg
     size: small
     content: >-
-
+      Josh Dolisca introduction
   - name: Erin Alessandro
     title: PE, ENV SP, DBIA, WEDG
     position: Director of Finance Operations

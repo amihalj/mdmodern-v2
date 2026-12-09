@@ -608,6 +608,9 @@
     position: relative;
     padding: 110px 0;
     overflow: hidden;
+    &.sm-pad {
+        padding: 10px 0;
+    }
     .container, .info-row {
         position: relative;
         z-index: 10;
@@ -620,10 +623,20 @@
         height: 130%;
         -o-object-fit: cover;
         object-fit: cover;
-        background-image: url(../img/prc_bg.png);
+        background-image: url(../img/background/prc_bg.png);
         background-size: cover;
         background-repeat: no-repeat;
         max-height: inherit;
+        &.services {
+            top: -25%;
+            height: 150%;
+        }
+        &.continuous {
+            top: -30%;
+            height: 150%;
+            background-repeat: repeat-y;
+            background-size: contain;
+        }
     }
 }
 

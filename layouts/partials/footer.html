@@ -4,15 +4,19 @@
     <div class="container">
         <div class="top-info">
             <div class="row gx-0 align-items-end">
-                <div class="col-lg-4">
+                <div class="col-lg-3 col-md-3">
                     <a href="#" class="foot-logo mb-5 mb-lg-0">
                         <img src="{{ .Site.Params.logo }}" alt="logo">
                     </a>
                 </div>
-                <div class="col-lg-4">
-                    <!--<a href="#" class="text-uppercase mb-5 mb-lg-0"> <span> private client </span> <i class="ti-arrow-top-right ms-2"></i> </a>-->
+                <div class="col-lg-3 col-md-6">
+                    <div class="legal-links mb-5 mb-lg-0">
+                        {{ range .Site.Menus.legal }}
+                            <a class="legal-link" href="{{ .URL }}">{{ .Name }}</a>
+                        {{ end }}
+                    </div>
                 </div>
-                <div class="col-lg-4">
+                <div class="col-lg-6 col-md-12">
                     <div class="top-links text-lg-end mb-5 mb-lg-0">
                         {{ range .Site.Menus.main }}
                             <a href="{{ .URL }}">{{ .Name }}</a>

@@ -1,0 +1,43 @@
+{{define "navbar"}} 
+{{ partial "navbar" . }}
+{{ end }}
+{{define "header"}}
+{{ partial "header-inner-2" .Params }}
+{{ end }}
+{{ define "main"}}
+
+
+{{ with .Params.content }}
+<section class="tc-project-style1">
+    <div class="description">
+        <div class="container">
+            <div class="text fsz-24 mb-20 fw-500 wow fadeInUp slow" data-wow-delay="0.2s"> {{ . | markdownify }}</div>
+        </div>
+    </div>
+</section>
+
+{{ end }}
+
+<section class="tc-services-style1">
+    <div class="content section-padding section-padding-x">
+        <div class="container">
+            <div class="services">
+
+                <div class="row">
+                    {{ range $k, $v := .Params.sections }}
+                    <div class="col-lg-12 legal-section">
+                        <h3 class="mt-50 color-title">{{ $v.title | markdownify }}</h3>
+                        <div class="text justified color-666 mt-10">
+                            {{ $v.content | markdownify }}
+                        </div>
+                    </div>
+                    {{ end }}
+                </div>
+            </div>
+        
+        </div>
+        <div class="bg pores continuous" data-speed="1.2"></div>
+    </div>
+</section>
+
+{{ end }}

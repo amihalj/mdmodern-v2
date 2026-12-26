@@ -6,7 +6,7 @@
 
 .inner-navbar-style1 .logo {
     width: auto;
-    height: 50px;;
+    height: 80px;;
 }
 
 .text {
@@ -14,7 +14,15 @@
         text-align: justify;
         margin-bottom: 20px;
     }
+    &.justified {
+        text-align: justify;
+    }
 }
+
+.capitalize {
+    text-transform: capitalize;
+}
+
 
 .about-us .text {
     text-align: justify;
@@ -690,3 +698,24 @@
     }
 }
 
+.gallery {
+    .row {
+        row-gap: 1rem; // vertical gap between rows
+    }
+    .gallery-item {
+        display: block;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        object-position: center;
+        margin: 0 auto;
+        border-radius: 8px; // optional rounded corners
+    }
+}
+
+.color-title {
+    i, em {
+        font-style: normal;
+        color: var(--color-yellow1);
+    }
+}

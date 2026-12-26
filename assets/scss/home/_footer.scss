@@ -27,6 +27,18 @@
                 text-transform: uppercase;
             }
         }
+        .legal-links {
+            text-align: center;
+            font-size: small;
+            :last-child {
+                margin-right: 0px;
+            }
+            a.legal-link {
+                text-transform: uppercase;
+                margin-right: 10px;
+            }
+        }
+        
     }
 
     .main-content {

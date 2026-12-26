@@ -1,0 +1,9 @@
+<div class="container gallery">
+    <div class="row">
+            {{ range . }}
+            <div class="col-lg-6 col-md-6 col-sm-12">
+                <img src="{{ .src }}" alt="{{ .alt }}" class="gallery-item" />
+            </div>
+            {{ end }}
+    </div>
+</div>

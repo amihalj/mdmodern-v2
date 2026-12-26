@@ -23,14 +23,18 @@
 <section class="tc-contact-form-style1">
     <div class="container">
         <div class="row justify-content-between">
-            <div class="col-lg-4">
-                <div class="info wow fadeInUp slow" data-wow-delay="0.2s">
-                    <h3 class="fsz-45 fw-500 mb-80"> {{ .catch_phrase }} </h3>
-                    <p class="fsz-14 color-666 mt-15"> Your email address will not be published. <br>
-                       {{ .labels.required }} <span class="text-danger"> * </span> </p>
+            <div class="col-md-4">
+                <div class="map-side">
+                    <div class="map">
+                        <img src="/img/background/map_no_line.png" alt="" class="map-img">
+                    </div>
+                    {{ with .Params.contact.content }}
+                        {{ . | markdownify }}
+                    {{ end }}
+                    
                 </div>
             </div>
-            <div class="col-lg-8">
+            <div class="col-md-8">
                 <form action="" class="form mt-5 mt-lg-0 wow fadeInUp slow" data-wow-delay="0.4s">
                     <div class="row">
                         <div class="col-lg-6">
@@ -69,10 +73,22 @@
                                     class="form-control"></textarea>
                             </div>
                         </div>
+                        <div class="col-lg-6 col-md-12">
+                            <a href="#" class="butn hover-bg-orange1 bg-black text-white text-capitalize rounded-pill mt-40">
+                                <span> {{ .labels.send }} <i class="fal fa-arrow-up-right ms-2"></i> </span>
+                            </a>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="info wow fadeInUp slow" data-wow-delay="0.2s">
+                                <h3 class="fw-500 mb-10"> {{ .catch_phrase }} </h3>
+                                <p class="fsz-14 color-666 mt-15"> Your email address will not be published. <br>
+                                   {{ .labels.required }} <span class="text-danger"> * </span> </p>
+                            </div>
+                        </div>
                     </div>
-                    <a href="#" class="butn hover-bg-orange1 text-capitalize bg-white rounded-pill mt-40">
-                        <span> {{ .labels.send }} <i class="fal fa-arrow-up-right ms-2"></i> </span>
-                    </a>
+                    
+                    
+                    
                     <!--<p class="fsz-12 color-666 mt-20"> By summiting, i’m agree to the <a href="#"
                             class="color-000 text-decoration-underline"> Terms & Conditions </a> </p>-->
                 </form>

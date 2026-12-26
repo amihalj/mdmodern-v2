@@ -11,7 +11,7 @@ params:
   sitename: moderndpc.com
   copyright: moderndpc.com
   organization: Modern Engineering
-  logo: /img/logos/logo_menu.png
+  logo: /img/logos/logo_menu2.png
   logo_splash: /img/logos/logo_splash_400.png
   intro_video: https://res.cloudinary.com/dceernr67/video/upload/v1719520642/modern-engineering-web/ppvxfcadlupusor1ora7.mp4
   powerBy: powered by [We bring apps](webringapps.com)
@@ -46,6 +46,10 @@ menu:
   - {Name: "Projects", Identifier: projects, Url: "/projects", Weight: 40}
   - {Name: "Our team", Identifier: team, Url: "/team", Weight: 50}
   - {Name: "Contact us", Identifier: contact, Url: "/contact", Weight: 50}
+
+  legal:
+  - {Name: "Terms and conditions", Identifier: smstac, Url: "/sms-terms-and-conditions", Weight: 10}
+  - {Name: "SMS Privacy policy", Identifier: smspp, Url: "/sms-privacy-policy", Weight: 10}
 
   projects:
   - {Name: "Drainage & utilities", Identifier: utilities, Url: "/projects/drainage-and-utilities", Weight: 10}

@@ -343,8 +343,16 @@
     }
 }
 
-.tc-contact-style3{
+.tc-contact-style3 {
     background-color: #ececec;
+
+    &.rezizable-padding {
+        padding: 40px 0;
+
+        @media (min-width: 992px) {
+            padding: 120px 0;
+        }
+    }
 }
 
 .tc-about-style3 .top-info {

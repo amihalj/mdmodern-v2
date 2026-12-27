@@ -23,10 +23,14 @@
 <section class="tc-contact-form-style1">
     <div class="container">
         <div class="row justify-content-between">
-            <div class="col-md-4">
+            <div class="col-md-4 d-none d-md-block">
                 <div class="map-side">
                     <div class="map">
-                        <img src="/img/background/map_no_line.png" alt="" class="map-img">
+                        <picture>
+                            <source media="(max-width: 767.98px)" srcset="">
+                            <source media="(min-width: 768px)" srcset="/img/background/map_no_line.png">
+                            <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" class="map-img">
+                        </picture>
                     </div>
                     {{ with .Params.contact.content }}
                         {{ . | markdownify }}

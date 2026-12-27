@@ -13,14 +13,18 @@
 
 
     <!--  Start contact  -->
-    <section class="tc-contact-style3">
+    <section class="tc-contact-style3 rezizable-padding">
         <div class="container">
             <div class="row">
                 <div class="col-lg-3">
-                    <div class="map-side">
-                        <h5 class="fsz-30 text-uppercase mb-90"> {{ .Params.contact.title }} </h5>
+                    <div class="map-side2">
+                        
                         <div class="map">
-                            <img src="/img/map.png" alt="" class="map-img">
+                            <picture>
+                                <source media="(max-width: 991.98px)" srcset="">
+                                <source media="(min-width: 992px)" srcset="/img/background/map_no_line.png">
+                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" class="map-img">
+                            </picture>
                         </div>
                         {{ with .Params.contact.content }}
                             {{ . | markdownify }}
@@ -31,8 +35,10 @@
                 <div class="col-lg-8 offset-lg-1">
                     <div class="contact-info">
                         <div class="row">
-                            <div class="col-lg-6">
+                            <div class="col-lg-9 offset-lg-0 col-md-6 offset-md-3 col-sm-8 offset-sm-2 text-center text-lg-start">
+                                
                                 <div class="info-card mb-30">
+                                    <h3 class="fsz-30 text-uppercase mb-90"> {{ .Params.contact.title }} </h3>
                                     <h4 class="fsz-45 text-uppercase mb-30"> {{ .Site.Params.contact.city }} </h4>
                                     <ul class="color-666 lh-6">
                                         <li> <a href="{{ .Site.Params.contact.map_link }}" target="_blank"> {{ .Site.Params.contact.address }} </a> </li>

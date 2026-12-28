@@ -1,0 +1,26 @@
+{{define "navbar"}} 
+{{ partial "navbar" . }}
+{{ end }}
+{{define "header"}}
+{{ partial "header-inner-2" .Params }}
+{{ end }}
+{{ define "main"}}
+
+
+<section class="tc-project-style1">
+    <div class="description">
+        <div class="container">
+            <div class="text fsz-24 mb-100 mb-20 fw-500 wow fadeInUp slow text-center" data-wow-delay="0.2s"> {{ .Params.subtitle | markdownify }}</div>
+            <div class="text-center  link holder mb-100">
+                <a href="/" class="butn hover-bg-orange1 bg-black text-white text-capitalize rounded-pill mt-20 mb-20">
+                    <span> {{.Params.link}} <i class="fal fa-arrow-up-right ms-2"></i> </span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+{{ end }}

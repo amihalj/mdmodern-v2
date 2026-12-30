@@ -52,7 +52,7 @@
                                     <i class="{{ . }}"></i>
                                 </div>
                                 {{ end }}
-                                <h5 class="fsz-24 mb-20"> {{ $v.title }} </h5>
+                                <h5 class="fsz-24 mb-20 text-center text-capitalize"> {{ $v.title }} </h5>
                                 {{ with .logo }}
                                 <div class="img">
                                     <img src="{{ . }}" alt="" class="img-cover">
@@ -66,9 +66,11 @@
                                     <div class="logos">
                                         <div class="row center-middle-logos">
                                                 {{ range . }}
-                                                <span class="logo-card grayscale wow fadeInUp slow" data-wow-delay="0.2s">
+                                                <span class="logo-card wow fadeInUp slow" data-wow-delay="0.2s">
+                                                    <span class="bg-tile"></span>
                                                     <img src="{{ .logo }}" alt="{{ .title }}" class="cert logo">
                                                     <p class="title"> {{ .title }} </p>
+                                                    
                                                 </span>
                                                 {{ end }}
                                         </div>

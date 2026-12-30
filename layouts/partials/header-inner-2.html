@@ -8,7 +8,7 @@
                 {{ end }}
             </div>
             {{ end  }}
-            <h1 class="title">{{ .h1 | markdownify  }}</h1>
+            <h1 class="title text-capitalize">{{ .h1 | markdownify  }}</h1>
             {{ with .intro }}
             <div class="text fsz-18 color-666 text-center"> {{ . | markdownify }} </div>
             {{ end }}

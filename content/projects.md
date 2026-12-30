@@ -15,7 +15,7 @@ meta:
   headline: null
 h1: Featured *Projects*
 intro: >-
-  Intro for projects
+  
 header_image: /img/projects/Watercolor.jpg
 
 sections:

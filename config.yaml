@@ -45,7 +45,7 @@ menu:
   - {Name: "Services", Identifier: services, Url: "/services", Weight: 30}
   - {Name: "Projects", Identifier: projects, Url: "/projects", Weight: 40}
   - {Name: "Our team", Identifier: team, Url: "/team", Weight: 50}
-  - {Name: "Contact us", Identifier: contact, Url: "/contact", Weight: 50}
+  - {Name: "Contact us", Identifier: contact, Url: "/contact", Weight: 60}
 
   legal:
   - {Name: "Terms and conditions", Identifier: smstac, Url: "/sms-terms-and-conditions", Weight: 10}

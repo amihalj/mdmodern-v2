@@ -2,7 +2,7 @@
 {{ partial "navbar" . }}
 {{ end }}
 {{define "header"}}
-    {{ partial "header-inner-2" .Params }}
+
 {{ end }}
 {{ define "main"}}
 
@@ -23,7 +23,7 @@
 <section class="tc-contact-form-style1">
     <div class="container">
         <div class="row justify-content-between">
-            <div class="col-md-4 d-none d-md-block">
+            <div class="col-md-6 col-lg-4 d-none d-sm-block">
                 <div class="map-side">
                     <div class="map">
                         <picture>
@@ -38,7 +38,8 @@
                     
                 </div>
             </div>
-            <div class="col-md-8">
+            <div class="col-lg-8 col-md-6">
+                {{ partial "header-inner-2" . }}
                 <form method="post" action="/form-success/" name="contact" data-netlify="true" class="form mt-5 mt-lg-0 wow fadeInUp slow" data-wow-delay="0.4s" >
                     <div class="row">
                         <div class="col-lg-6">

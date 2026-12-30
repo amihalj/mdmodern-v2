@@ -4,9 +4,13 @@
     }
 }
 
-.inner-navbar-style1 .logo {
-    width: auto;
-    height: 80px;;
+.inner-navbar-style1 
+{
+    padding: 10px 4vw;
+    .logo {
+        width: auto;
+        height: 80px;
+    }
 }
 
 .text {
@@ -82,7 +86,7 @@
     .cert.logo {
         max-width: 235px;
         max-height: 145px;
-
+        z-index: 100;
         width: 105px;
     }
     p.title {
@@ -91,6 +95,20 @@
         right: 0;
         bottom: 20px;
         text-align: center;
+    }
+    .bg-tile {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top:0;
+        bottom:0;
+        background-color: var(--color-brown1);
+        opacity: 0.2;
+        
+    }
+    &:hover .bg-tile {
+
+        background-color: var(--color-yellow1)
     }
 }
 
@@ -129,6 +147,24 @@
 
     .top-info .foot-logo{
         height: 120px;
+    }
+
+    .foot-brand {
+        display: flex;
+        align-items: flex-end;      /* vertical centering */
+        gap: 16px;                /* space between logo and title */
+    }
+    
+    .foot-brand .foot-logo {
+        flex-shrink: 0;           /* prevent logo from shrinking */
+    }
+    
+    .foot-brand .foot-logo img {
+        display: block;           /* remove inline baseline gap */
+    }
+    
+    .foot-brand h5 {
+        margin: 0;                /* remove default h5 top/bottom margin */
     }
 }
 
@@ -650,7 +686,7 @@
         &.continuous {
             top: -30%;
             height: 150%;
-            background-repeat: repeat-y;
+            background-repeat: repeat;
             background-size: contain;
         }
     }
@@ -669,13 +705,13 @@
     }
 
     &.slimmer {
-        height: 400px;
+        height: 600px;
         min-height: 50vh;
         display: flex;
         align-items: flex-end;
-        padding: 100px 0;
+        padding: 180px 0;
         .bg {
-            height: 120%;
+            height: 150%;
             margin-top: -5%;
         }
     }
@@ -725,5 +761,11 @@
     i, em {
         font-style: normal;
         color: var(--color-yellow1);
+    }
+}
+
+.tc-contact-form-style1 {
+    .map-side {
+        padding: 50px 0;
     }
 }

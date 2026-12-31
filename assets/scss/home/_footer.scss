@@ -21,18 +21,32 @@
             height: 40px;
         }
         .top-links {
-            display: flex;
-            justify-content: space-between;
+            display: inline-block;
             a {
-                text-transform: uppercase;
+                border-right:solid 1px #666;
+                padding:0 5px 0 0;
             }
+            :last-child {
+                border-right: none;
+            }
+            @media (min-width: 470px) {
+                display: flex;
+                text-transform: uppercase;
+                a {
+                    border-right: none;
+                    padding:0;
+                }
+            }
+            
+            justify-content: space-between;
+            
         }
         
         
     }
 
     .main-content {
-        padding: 100px 0;
+        padding: 50px 0 0 0;
 
         .legal-links {
             :last-child {

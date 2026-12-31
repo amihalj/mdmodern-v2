@@ -5,7 +5,7 @@
         <div class="top-info">
             <div class="row gx-0 align-items-end">
                 <div class="col-lg-6 col-md-12">
-                    <div class="foot-brand clear-end mb-5 mb-lg-0">
+                    <div class="foot-brand clear-end mb-5 mb-lg-0 me-md-5">
                         <a href="#" class="foot-logo ">
                             <img src="{{ .Site.Params.logo }}" alt="logo">
                         </a>
@@ -22,7 +22,7 @@
                 
             </div>
         </div>
-        <div class="main-content">
+        <div class="main-content mb-5 ">
             <div class="row">
                 <div class="col-lg-4 col-12 mb-5 mb-lg-0">
                     <div class="legal-links  text-uppercase fsz-14">
@@ -31,9 +31,9 @@
                         {{ end }}
                     </div>
                 </div>
-                <div class="col-lg-5 col-8 offset-lg-1 mb-5 mb-lg-0">
+                <div class="col-lg-5 col-8 offset-lg-1">
                     <div class="adresses">
-                        <div class="adress-card mb-70">
+                        <div class="adress-card">
                             <h5 class="fsz-24 text-uppercase fw-500 lh-5 mb-4">{{ .Site.Params.contact.city }}</h5>
                             <ul class="color-999 lh-5">
                                 <li> <a href="{{ .Site.Params.contact.map_link }}" target="_blank"> {{ .Site.Params.contact.address }} </a> </li>
